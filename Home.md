@@ -1,3 +1,1 @@
-Welcome to the textsynth wiki!
-
-Initial page.
+# Testing Wiki
